@@ -121,3 +121,16 @@ them in the following way: yourname_numiterations_numCUs_BIDA03.png - example: a
 ## Results produced by the attendees according to the above mentioned naming convention:
 
 ![Emiliano_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/Emiliano_4_8_BIDA03.png?raw=true)
+![Emiliano_8_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/Emiliano_8_16_BIDA03.png?raw=true)
+![Kevin_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/Kevin_4_8_BIDA03.png?raw=true)
+![Kevin_8_64_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/Kevin_8_64_BIDA03.png?raw=true)
+![Willy_4_8_BID03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/Willy_4_8_BID03.png?raw=true)
+![Willy_6_4_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/Willy_6_4_BIDA03.png?raw=true)
+![abhishek_20_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/abhishek_20_16_BIDA03.png?raw=true)
+![dmitri_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/dmitri_4_8_BIDA03.png?raw=true)
+![dmitri_6_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/dmitri_6_16_BIDA03.png?raw=true)
+![eric_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/eric_4_8_BIDA03.png?raw=true)
+![eric_8_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/eric_8_8_BIDA03.png?raw=true)
+![giulio_3_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/giulio_3_16_BIDA03.png?raw=true)
+![giulio_6_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/giulio_6_16_BIDA03.png?raw=true)
+![gunwoo_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/gunwoo_4_8_BIDA03.png?raw=true)
