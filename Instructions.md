@@ -114,3 +114,6 @@ You could try the same example asking for:
 * etc.
 
 And at the end compare the sampling of PC0/PC1 for the different cases.
+
+Please send the pictures of the PC sampling to ardita.shkurti@gmail.com naming 
+them in the following way: yourname_numiterations_numCUs_BIDA03.png - example: ardita_4_8_BIDA03.png
