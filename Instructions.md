@@ -29,9 +29,9 @@ You can find the files that you will be using [here](https://bitbucket.org/extas
 
 ssh username@workflow.iu.xsede.org
 
-wget https://bitbucket.org/extasy-project/hands-on-session-part-1-bida03/get/bida03_5.tar.gz
-tar -xvf bida03_5.tar.gz
-cd extasy-project-hands-on-session-part-1-bida03-d6e36f301949
+wget https://github.com/ashkurti/hands-on-session-part-1-bida03/archive/1.tar.gz
+tar -xvf 1.tar.gz
+cd hands-on-session-part-1-bida03-1
 
 source /opt/tutorials/radical-tutorial/rp-tut.sh
 virtualenv --system-site-packages $HOME/ve
