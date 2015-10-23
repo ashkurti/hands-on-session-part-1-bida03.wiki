@@ -4,7 +4,7 @@
 The example system that will be used for this hands on tutorial is a short peptide – BIDA03 (following figure) - related to the C-terminus of neuropeptide Y (NPY), and is of interest as a potential appetite suppressant for the treatment of obesity.
 
 
-![01_bida03.jpg](https://bitbucket.org/repo/nGe76o/images/1966375726-01_bida03.jpg)
+![01_bida03.jpg](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/01_bida03.jpg?raw=true)
 
 The C-terminus of NPY is believed to be critical to the binding to Y-receptors, but at present there is no structural data on this. As a result it is a popular target for simulation studies – see e.g. Ozer et al., JCTC 2010, 6, 3026-38.
 
@@ -13,11 +13,11 @@ Using a (relatively slow) conventional MD simulation approach (8 x 100ns simulat
 
 Analysis of ensemble diversity as a function of simulation length:
 
-![02_bida03_diversity.jpg](https://bitbucket.org/repo/nGe76o/images/2925245961-02_bida03_diversity.jpg)
+![02_bida03_diversity.jpg](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/02_bida03_diversity.jpg?raw=true)
 
 PC0/PC1 sampling for full 8x100 ns ensemble:
 
-![03_bida03_pcz_standard_md.jpg](https://bitbucket.org/repo/nGe76o/images/2923064886-03_bida03_pcz_standard_md.jpg)
+![03_bida03_pcz_standard_md.jpg](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/03_bida03_pcz_standard_md.jpg?raw=true)
 
 ## Enhanced sampling approach through the coco amber workflow of extasy ##
 In this workshop you will use an enhanced sampling approach to study the same system. 
