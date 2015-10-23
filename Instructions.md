@@ -117,3 +117,7 @@ And at the end compare the sampling of PC0/PC1 for the different cases.
 
 Please send the pictures of the PC sampling to ardita.shkurti@gmail.com naming 
 them in the following way: yourname_numiterations_numCUs_BIDA03.png - example: ardita_4_8_BIDA03.png
+
+## Results produced by the attendees according to the above mentioned naming convention:
+
+![Emiliano_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/Emiliano_4_8_BIDA03.png?raw=true)
