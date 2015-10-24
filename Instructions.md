@@ -134,3 +134,7 @@ them in the following way: yourname_numiterations_numCUs_BIDA03.png - example: a
 ![giulio_3_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/giulio_3_16_BIDA03.png?raw=true)
 ![giulio_6_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/giulio_6_16_BIDA03.png?raw=true)
 ![gunwoo_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/gunwoo_4_8_BIDA03.png?raw=true)
+![gunwoo_8_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/gunwoo_8_16_BIDA03.png?raw=true)
+![gunwoo_16_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/gunwoo_16_8_BIDA03.png?raw=true)
+![christine_4_16_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/christine_4_16_BIDA03.png?raw=true)
+![christine_4_8_BIDA03.png](https://github.com/ashkurti/hands-on-session-part-1-bida03/blob/master/Tutorial/christine_4_8_BIDA03.png?raw=true)
